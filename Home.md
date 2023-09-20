@@ -1,4 +1,4 @@
-[[images/hystrix-logo-tagline-640.png]]
+[[images/logo.png]]
 
 1. <a href="#what">What Is Hystrix?</a>
 1. <a href="#purpose">What Is Hystrix For?</a>
