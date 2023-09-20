@@ -1,6 +1,6 @@
 * [Home](https://github.com/ITU-GammaTeam/GammaSwarm-Demo/wiki)
 * [Introduction to CrazyFlie2.1 and Lab](https://github.com/ITU-GammaTeam/GammaSwarm-Demo/wiki/Introduction-to-CrazyFlie2.1-and-Lab)
-* [Swarm Algorithms](https://github.com/ITU-GammaTeam/GammaSwarm-Demo/wiki/Swarm-Algorithms)
+* [Swarm Algorithms](https://github.com/ITU-GammaTeam/GammaSwarm-Demo/wiki/Swarm-Algorithms.md)
 * [How To Use](https://github.com/Netflix/Hystrix/wiki/How-To-Use)
 * [Operations](https://github.com/Netflix/Hystrix/wiki/Operations)
 * [Configuration](https://github.com/Netflix/Hystrix/wiki/Configuration)
