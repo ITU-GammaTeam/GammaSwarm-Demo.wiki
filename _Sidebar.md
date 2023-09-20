@@ -1,5 +1,5 @@
 * [Home](https://github.com/Netflix/Hystrix/wiki)
-* [Getting Started](https://github.com/Netflix/Hystrix/wiki/Getting-Started)
+* [Introduction to CrazyFlie2.1 and Lab](https://github.com/Netflix/Hystrix/wiki/Getting-Started)
 * [How it Works](https://github.com/Netflix/Hystrix/wiki/How-it-Works)
 * [How To Use](https://github.com/Netflix/Hystrix/wiki/How-To-Use)
 * [Operations](https://github.com/Netflix/Hystrix/wiki/Operations)
