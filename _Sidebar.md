@@ -2,4 +2,4 @@
 * [Introduction-to-CrazyFlie2.1-and-Lab](https://github.com/ITU-GammaTeam/GammaSwarm-Demo/wiki/Introduction-to-CrazyFlie2.1-and-Lab)
 * [Swarm-Algorithms](https://github.com/ITU-GammaTeam/GammaSwarm-Demo/wiki/Swarm-Algorithms)
 * [Examples](https://github.com/Netflix/Hystrix/wiki/End-to-End-Examples)
-* [How To Use](https://github.com/Netflix/Hystrix/wiki/How-To-Use)
+* [References](https://github.com/Netflix/Hystrix/wiki/How-To-Use)
