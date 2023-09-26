@@ -2,11 +2,10 @@
 
 1. <a href="#Flow">X</a>
 1. <a href="#SequenceDiagram">X</a>
-1. <a href="#CircuitBreaker">X</a>
 1. <a href="#Isolation">X</a>
 1. <a href="#Threads">X</a>
 1. <a href="#RequestCollapsing">X</a>
-1. <a href="#RequestCaching">X</a>
+
 
 <a name='Flow'/>
 
@@ -29,8 +28,6 @@ The following sections will explain this flow in greater detail:
 <a name="flow3" />
 
 ### 3. Is the Response Cached?
-
-
 
 
 
