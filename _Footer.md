@@ -1,2 +1,2 @@
-**A Netflix Original Production**  
-[Tech Blog](http://techblog.netflix.com) | [Twitter @NetflixOSS](https://twitter.com/#!/NetflixOSS) | [Twitter @HystrixOSS](https://twitter.com/#!/HystrixOSS) | [Jobs](http://jobs.netflix.com)
+**İTÜ GAMMA TEAM**  
+[Site](COMING SOON) | [Instagram @gamma.itu](https://www.instagram.com/gamma.itu/) | [LinkedIn @İTÜ Gamma Takımı](https://tr.linkedin.com/company/itü-gamma-takımı) 
