@@ -20,7 +20,7 @@
 
 <a name="principles" />
 
-## What Design Principles Underlie GammaSwarm?
+## What Principles Underlie Gamma Team ?
 
 
 Learn more about [[How It Works]] and [[How To Use]].
