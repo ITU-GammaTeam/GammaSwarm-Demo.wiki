@@ -1,3 +1,5 @@
+# Wiki Hala Yazım Aşamasındadır Bu Sebepten Düzensizdir!
+
 [[images/logo.png]]
 
 1. <a href="#what">What Is GammaSwarm ?</a>
