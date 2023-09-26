@@ -38,6 +38,7 @@ The following sections will explain this flow in greater detail:
 
 ## Sequence Diagram
 
+### ALT BASLIK
 
 
 
@@ -45,19 +46,23 @@ The following sections will explain this flow in greater detail:
 
 ## Isolation
 
+### ALT BASLIK
+
 
 
 <a name='Threads'/>
 
 ## Threads
 
+### ALT BASLIK
 
 
 <a name='RequestCollapsing'/>
 
 ## Request Collapsing
 
-### Sequence Diagram
+### ALT BASLIK
+
 
 
 
