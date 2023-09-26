@@ -1,19 +1,12 @@
 ## Contents
-1. <a href="#binaries">Getting Binaries</a>
-1. <a href="#hello">&ldquo;Hello World!&rdquo;</a>
-1. <a href="#building">Building</a>
+1. <a href="#crazyflie">Introduction to CrazyFlie 2.1</a>
+1. <a href="#lab">Our Workshop and Work Area</a>
 
-<a name="binaries" />
+<a name="lab" />
 
-## Getting Binaries
+## Introduction to CrazyFlie 2.1
 
+<a name="lab" />
 
-<a name="hello" />
+## Our Lab and Work Area
 
-## Hello World!
-
-<a name="building" />
-
-## Building
-
-To checkout the source and build:
