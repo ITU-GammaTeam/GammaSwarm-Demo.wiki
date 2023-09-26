@@ -9,7 +9,7 @@
 ## What Is GammaSwarm?
 
 
-#### History of Hystrix
+#### History of ITU GAMMA TEAM
 
 * [&ldquo;NAME;](https://github.com/ITU-GammaTeam/GammaSwarm-Demo/tree/main)
 
