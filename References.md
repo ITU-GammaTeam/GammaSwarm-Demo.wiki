@@ -9,7 +9,7 @@
 ## All References
 
 
-* [Making Netflix API More Resilient](LINK)
+* [Example References](LINK)
 
 
 
