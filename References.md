@@ -9,7 +9,7 @@
 ## All References
 
 
-* [Making Netflix API More Resilient](http://techblog.netflix.com/2011/12/making-netflix-api-more-resilient.html)
+* [Making Netflix API More Resilient](LINK)
 
 
 
