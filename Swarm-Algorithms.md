@@ -49,8 +49,7 @@ The following sections will explain this flow in greater detail:
 
 <a name='Threads'/>
 
-### Threads & Thread Pools
-
+## Threads
 
 
 
